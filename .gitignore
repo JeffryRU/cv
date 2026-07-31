@@ -1,0 +1,3 @@
+# Intermedios de RenderCV — el PDF, el PNG y el Markdown sí se versionan
+output/*.typ
+output/*.html
