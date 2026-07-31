@@ -10,13 +10,18 @@
 # Perfil
 Estudiante de Ingeniería de Computación y Sistemas en búsqueda de prácticas preprofesionales. Construyo aplicaciones web de extremo a extremo integrando modelos de lenguaje: mi proyecto principal, **GenOVA**, es una plataforma en producción (Angular + FastAPI + PostgreSQL/pgvector) con más de 530 commits propios. Trabajo con especificaciones antes del código, pruebas automatizadas, CI/CD y Docker.
 
-# Educación
+# Educación y Certificaciones
 ## **Universidad Privada Antenor Orrego (UPAO)**, Bach. en Ingeniería de Computación y Sistemas -- Trujillo, Perú
 Feb 2022 – presente
 
 - Cursando IX ciclo — habilitado para prácticas preprofesionales
 
 - Tesis en curso: efecto de la IA Generativa en la calidad técnica de Objetos Virtuales de Aprendizaje, evaluada con ISO/IEC 25010, SCORM y TAM
+
+
+
+## **Colegio de Ingenieros del Perú — CD La Libertad**, Cert. en Power Pivot y Power BI -- Trujillo, Perú
+Jun 2025
 
 
 
@@ -91,7 +96,7 @@ Ago 2024 – Dic 2024
 
 **Frameworks:** Angular, React, FastAPI, Spring Boot, Tailwind CSS, SQLAlchemy
 
-**Datos e IA:** PostgreSQL, MySQL, pgvector, ChromaDB, RAG, Ollama, Groq, OpenRouter
+**Datos e IA:** PostgreSQL, MySQL, pgvector, ChromaDB, RAG, Ollama, Groq, OpenRouter, Power BI, Power Pivot
 
 **DevOps y pruebas:** Docker, Terraform (AWS), Jenkins, GitHub Actions, Git, pytest, Vitest
 

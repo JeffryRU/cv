@@ -21,7 +21,7 @@ cv:
         propios. Trabajo con especificaciones antes del código, pruebas automatizadas,
         CI/CD y Docker."
 
-    Educación:
+    Educación y Certificaciones:
       - institution: Universidad Privada Antenor Orrego (UPAO)
         area: Ingeniería de Computación y Sistemas
         degree: Bach.
@@ -32,6 +32,12 @@ cv:
           - "Cursando IX ciclo — habilitado para prácticas preprofesionales"
           - "Tesis en curso: efecto de la IA Generativa en la calidad técnica de
             Objetos Virtuales de Aprendizaje, evaluada con ISO/IEC 25010, SCORM y TAM"
+
+      - institution: Colegio de Ingenieros del Perú — CD La Libertad
+        area: Power Pivot y Power BI
+        degree: Cert.
+        location: Trujillo, Perú
+        date: 2025-06
 
     Proyectos:
       - name: "[GenOVA](https://github.com/GenOVA-UPAO/GenOVA) — Generación de material educativo con IA"
@@ -104,7 +110,8 @@ cv:
       - label: Frameworks
         details: Angular, React, FastAPI, Spring Boot, Tailwind CSS, SQLAlchemy
       - label: Datos e IA
-        details: PostgreSQL, MySQL, pgvector, ChromaDB, RAG, Ollama, Groq, OpenRouter
+        details: PostgreSQL, MySQL, pgvector, ChromaDB, RAG, Ollama, Groq, OpenRouter,
+          Power BI, Power Pivot
       - label: DevOps y pruebas
         details: Docker, Terraform (AWS), Jenkins, GitHub Actions, Git, pytest, Vitest
       - label: Automatización
