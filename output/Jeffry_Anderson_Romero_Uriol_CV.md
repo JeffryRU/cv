@@ -14,7 +14,7 @@ Estudiante de Ingeniería de Computación y Sistemas en búsqueda de prácticas 
 ## **Universidad Privada Antenor Orrego (UPAO)**, Bach. en Ingeniería de Computación y Sistemas -- Trujillo, Perú
 Feb 2022 – presente
 
-- Cursando IX ciclo — habilitado para prácticas preprofesionales
+- Cursando X ciclo, el último de la carrera — egreso previsto en diciembre de 2026
 
 - Tesis en curso: efecto de la IA Generativa en la calidad técnica de Objetos Virtuales de Aprendizaje, evaluada con ISO/IEC 25010, SCORM y TAM
 
