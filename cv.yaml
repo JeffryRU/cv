@@ -2,7 +2,7 @@
 
 cv:
   name: Jeffry Anderson Romero Uriol
-  headline: Ingeniería de Computación y Sistemas — IA Generativa y Desarrollo Web
+  headline: Estudiante de Ingeniería de Computación y Sistemas — desarrollo web e IA generativa
   location: Trujillo, Perú
   email: jeffry.25.ru@gmail.com
   phone: "+51927760122"
@@ -18,20 +18,19 @@ cv:
         preprofesionales. Construyo aplicaciones web de extremo a extremo integrando
         modelos de lenguaje: mi proyecto principal, **GenOVA**, es una plataforma en
         producción (Angular + FastAPI + PostgreSQL/pgvector) con más de 530 commits
-        propios. Trabajo con especificaciones antes del código, pruebas automatizadas,
-        CI/CD y Docker."
+        propios. Escribo la especificación antes que el código y trabajo con pruebas
+        automatizadas, integración continua y Docker."
 
-    Educación y Certificaciones:
+    Educación y certificaciones:
       - institution: Universidad Privada Antenor Orrego (UPAO)
         area: Ingeniería de Computación y Sistemas
-        degree: Bach.
         location: Trujillo, Perú
         start_date: 2022-02
         end_date: present
         highlights:
           - "Cursando X ciclo, el último de la carrera — egreso previsto en
             diciembre de 2026"
-          - "Tesis en curso: efecto de la IA Generativa en la calidad técnica de
+          - "Tesis en curso: efecto de la IA generativa en la calidad técnica de
             Objetos Virtuales de Aprendizaje, evaluada con ISO/IEC 25010, SCORM y TAM"
 
       - institution: Colegio de Ingenieros del Perú — CD La Libertad
@@ -48,23 +47,26 @@ cv:
           OpenRouter · Docker · SCORM 1.2
         highlights:
           - Plataforma web que genera Objetos Virtuales de Aprendizaje con el modelo
-            pedagógico 5E y los exporta como paquetes **SCORM 1.2** listos para un LMS
-          - Backend **FastAPI** con ~70 endpoints REST, autenticación JWT + bcrypt,
-            progreso en vivo por SSE, cola durable con Redis y RAG multimodal sobre
-            **pgvector**, con validación y auto-reparación del HTML generado por el LLM
-          - "Diseñé el *harness* de agentes y el flujo **Spec-Driven Development** del
-            repo: ninguna feature se implementa sin especificación aprobada ni se
-            cierra sin pruebas verdes (Vitest, pytest, BDD) y CI en GitHub Actions"
+            pedagógico 5E y los exporta como paquetes **SCORM 1.2** listos para subir
+            a un LMS
+          - Backend **FastAPI** con unos 70 endpoints REST, autenticación JWT y bcrypt,
+            progreso en tiempo real por SSE, cola persistente con Redis y RAG multimodal
+            sobre **pgvector**, con validación y reparación automática del HTML que
+            genera el modelo
+          - "Diseñé el *harness* de agentes y el flujo de desarrollo guiado por
+            especificación del repositorio: ninguna funcionalidad se implementa sin una
+            especificación aprobada, ni se cierra sin las pruebas en verde (Vitest,
+            pytest, BDD) e integración continua en GitHub Actions"
 
-      - name: "[TesisHelper](https://github.com/JeffryRU/TesisHelper) — Harness multiagente para investigación"
+      - name: "[TesisHelper](https://github.com/JeffryRU/TesisHelper) — Orquestador multiagente para investigación académica"
         start_date: 2026-06
         end_date: 2026-07
         summary: Python · uv · pytest · pandoc · API de Zotero
         highlights:
-          - Orquestador multiagente para el ciclo completo de una tesis — redacción,
-            bibliografía, revisión y exportación a `.docx`
-          - Definí un *documento de la verdad* en YAML validado por scripts
-            deterministas y cubierto con `pytest`, de modo que la consistencia la
+          - Cubre el ciclo completo de una tesis — redacción, bibliografía, revisión
+            y exportación a `.docx`
+          - Definí una *única fuente de verdad* en YAML, validada por scripts
+            deterministas y cubierta con `pytest`, de modo que la consistencia la
             garantiza el código y no el modelo
 
       - name: "[RSL_RAG](https://github.com/JeffryRU/RSL_RAG) — Sistema RAG local para revisión sistemática"
@@ -72,31 +74,32 @@ cv:
         end_date: 2026-06
         summary: FastAPI · ChromaDB · Ollama · n8n · Docker Compose
         highlights:
-          - Alternativa 100% local a NotebookLM que indexa PDFs académicos en ChromaDB
-            y los consulta con modelos servidos por Ollama, sin APIs de pago
-          - "Automaticé el flujo con **n8n**: detecta filas pendientes en Google
-            Sheets, consulta el servicio RAG y escribe los resultados de vuelta"
+          - Alternativa 100% local a NotebookLM que indexa artículos académicos en PDF
+            sobre ChromaDB y los consulta con modelos servidos por Ollama, sin API de pago
+          - "Automaticé el flujo con **n8n**: detecta las filas pendientes en Google
+            Sheets, consulta el servicio RAG y devuelve los resultados a la hoja"
 
       - name: "[MovieSphere](https://github.com/MovieSphere) — Plataforma de microservicios"
         start_date: 2025-04
         end_date: 2025-07
         summary: Java Spring Boot · TypeScript · Terraform (AWS) · Jenkins · Docker
         highlights:
-          - Proyecto en equipo de 8 microservicios; me encargué de la infraestructura
-            como código en **Terraform** sobre AWS y del entorno de CI con **Jenkins**
+          - Proyecto en equipo con 8 microservicios; me encargué de la infraestructura
+            como código en **Terraform** sobre AWS y del entorno de integración continua
+            con **Jenkins**
 
-    Experiencia en Proyectos:
+    Experiencia en proyectos:
       - company: EduAccess — Tutoring and Academic Support
-        position: Desarrollador backend (Scrum Team Member)
+        position: Desarrollador backend (equipo Scrum)
         location: UPAO, Trujillo
         start_date: 2024-08
         end_date: 2024-12
         highlights:
-          - Plataforma en **Spring Boot + Angular** para que docentes compartan
+          - Plataforma en **Spring Boot + Angular** para que los docentes compartan
             material con estudiantes en riesgo académico; desarrollé la creación de
             cursos, la gestión documental y las notificaciones automáticas
       - company: Megalabs
-        position: Desarrollador full-stack (Scrum Team Member)
+        position: Desarrollador full-stack (equipo Scrum)
         location: UPAO, Trujillo
         start_date: 2024-08
         end_date: 2024-12
@@ -105,7 +108,7 @@ cv:
             de laboratorio; implementé la seguridad del frontend, la página de inicio,
             el dashboard y el módulo de calendario
 
-    Habilidades Técnicas:
+    Habilidades técnicas:
       - label: Lenguajes
         details: Python, Java, TypeScript, JavaScript, SQL, HTML/CSS
       - label: Frameworks
@@ -116,7 +119,7 @@ cv:
       - label: DevOps y pruebas
         details: Docker, Terraform (AWS), Jenkins, GitHub Actions, Git, pytest, Vitest
       - label: Automatización
-        details: n8n, Power Automate, harnesses de agentes, Spec-Driven Development
+        details: n8n, Power Automate, orquestación de agentes, Spec-Driven Development
       - label: Metodologías
         details: Scrum, BDD/Gherkin, ISO/IEC 25010, SCORM, PMBOK
       - label: Idiomas
