@@ -8,51 +8,39 @@
 
 
 # Perfil
-Estudiante de Ingeniería de Computación y Sistemas en búsqueda de prácticas preprofesionales. Construyo aplicaciones web de extremo a extremo integrando modelos de lenguaje: mi proyecto principal, **GenOVA**, es una plataforma en producción (Angular + FastAPI + PostgreSQL/pgvector) con más de 530 commits propios. Escribo la especificación antes que el código y trabajo con pruebas automatizadas, integración continua y Docker.
+Estudiante de último ciclo en búsqueda de prácticas preprofesionales para aplicar y fortalecer mis conocimientos en programación y análisis de datos. Desarrollo aplicaciones web de extremo a extremo con Angular, React, FastAPI y PostgreSQL, entre otras tecnologías. Escribo la especificación antes que el código y cierro cada funcionalidad con pruebas en verde e integración continua. Aprendo herramientas nuevas por cuenta propia y las llevo a proyectos reales; me integro con facilidad en equipos ágiles.
 
 # Educación y certificaciones
 ## **Universidad Privada Antenor Orrego (UPAO)**, Ingeniería de Computación y Sistemas -- Trujillo, Perú
 Feb 2022 – presente
 
-- Cursando X ciclo, el último de la carrera — egreso previsto en diciembre de 2026
+- Cursando X ciclo, el último de la carrera con egreso previsto en diciembre de 2026
 
-- Tesis en curso: efecto de la IA generativa en la calidad técnica de Objetos Virtuales de Aprendizaje, evaluada con ISO/IEC 25010, SCORM y TAM
+- Tesis en curso: Efecto de la IA generativa en la calidad técnica de Objetos Virtuales de Aprendizaje, evaluada con ISO/IEC 25010, SCORM y TAM
 
 
 
-## **Colegio de Ingenieros del Perú — CD La Libertad**, Cert. en Power Pivot y Power BI -- Trujillo, Perú
+## **Colegio de Ingenieros del Perú - CD La Libertad**, Cert. en Power Pivot y Power BI -- Trujillo, Perú
 Jun 2025
 
 
 
 # Proyectos
-## **[GenOVA](https://github.com/GenOVA-UPAO/GenOVA) — Generación de material educativo con IA**
+## **[GenOVA](https://github.com/GenOVA-UPAO/GenOVA) - Generación de material educativo con IA**
 
 May 2026 – presente
 
-Angular 22 · FastAPI · Supabase (PostgreSQL + pgvector) · Groq / OpenRouter · Docker · SCORM 1.2
+Angular 22 · FastAPI · Supabase (PostgreSQL + pgvector) · LangChain/LangGraph · Groq / OpenRouter · Docker · SCORM 1.2
 
-- Plataforma web que genera Objetos Virtuales de Aprendizaje con el modelo pedagógico 5E y los exporta como paquetes **SCORM 1.2** listos para subir a un LMS
+- Plataforma web que genera Objetos Virtuales de Aprendizaje (OVA) con el modelo pedagógico 5E y los exporta como paquetes **SCORM 1.2** listos para subir a un LMS (Moodle, Canvas, Chamilo)
 
-- Backend **FastAPI** con unos 70 endpoints REST, autenticación JWT y bcrypt, progreso en tiempo real por SSE, cola persistente con Redis y RAG multimodal sobre **pgvector**, con validación y reparación automática del HTML que genera el modelo
+- Backend **FastAPI** con unos 120 endpoints REST, autenticación JWT y bcrypt, progreso en tiempo real por SSE, logging y monitoreo con **LangSmith**, cola persistente con Redis y RAG multimodal sobre **pgvector**, con agentes que validan y reparan automáticamente el HTML que genera el modelo
 
-- Diseñé el *harness* de agentes y el flujo de desarrollo guiado por especificación del repositorio: ninguna funcionalidad se implementa sin una especificación aprobada, ni se cierra sin las pruebas en verde (Vitest, pytest, BDD) e integración continua en GitHub Actions
-
-
-
-## **[TesisHelper](https://github.com/JeffryRU/TesisHelper) — Orquestador multiagente para investigación académica**
-
-Jun 2026 – Jul 2026
-
-Python · uv · pytest · pandoc · API de Zotero
-
-- Cubre el ciclo completo de una tesis — redacción, bibliografía, revisión y exportación a `.docx`
-
-- Definí una *única fuente de verdad* en YAML, validada por scripts deterministas y cubierta con `pytest`, de modo que la consistencia la garantiza el código y no el modelo
+- Diseñé el *harness* de agentes y el flujo de desarrollo guiado por especificación del repositorio: ninguna funcionalidad se implementa sin una especificación aprobada, ni se cierra sin las pruebas en verde (Vitest, pytest, BDD, E2E) e integración continua en GitHub Actions
 
 
 
-## **[RSL_RAG](https://github.com/JeffryRU/RSL_RAG) — Sistema RAG local para revisión sistemática**
+## **[RSL_RAG](https://github.com/JeffryRU/RSL_RAG) - Sistema RAG local para revisión sistemática**
 
 May 2026 – Jun 2026
 
@@ -64,7 +52,7 @@ FastAPI · ChromaDB · Ollama · n8n · Docker Compose
 
 
 
-## **[MovieSphere](https://github.com/MovieSphere) — Plataforma de microservicios**
+## **[MovieSphere](https://github.com/MovieSphere) - Plataforma de microservicios**
 
 Abr 2025 – Jul 2025
 
@@ -75,7 +63,7 @@ Java Spring Boot · TypeScript · Terraform (AWS) · Jenkins · Docker
 
 
 # Experiencia en proyectos
-## **Desarrollador backend (equipo Scrum)**, EduAccess — Tutoring and Academic Support -- UPAO, Trujillo
+## **Desarrollador backend (Scrum Team Member)**, EduAccess - Tutoring and Academic Support -- UPAO, Trujillo
 
 Ago 2024 – Dic 2024
 
@@ -83,7 +71,7 @@ Ago 2024 – Dic 2024
 
 
 
-## **Desarrollador full-stack (equipo Scrum)**, Megalabs -- UPAO, Trujillo
+## **Desarrollador full-stack (Scrum Team Member)**, Megalabs -- UPAO, Trujillo
 
 Ago 2024 – Dic 2024
 
@@ -94,14 +82,12 @@ Ago 2024 – Dic 2024
 # Habilidades técnicas
 **Lenguajes:** Python, Java, TypeScript, JavaScript, SQL, HTML/CSS
 
-**Frameworks:** Angular, React, FastAPI, Spring Boot, Tailwind CSS, SQLAlchemy
+**Frameworks:** Angular, React, FastAPI, Spring Boot, Tailwind CSS
 
-**Datos e IA:** PostgreSQL, MySQL, pgvector, ChromaDB, RAG, Ollama, Groq, OpenRouter, Power BI, Power Pivot
+**Datos e IA:** PostgreSQL, MySQL, MongoDB, Supabase, LangChain/LangGraph, Ollama, n8n, Power BI, Power Pivot
 
 **DevOps y pruebas:** Docker, Terraform (AWS), Jenkins, GitHub Actions, Git, pytest, Vitest
 
-**Automatización:** n8n, Power Automate, orquestación de agentes, Spec-Driven Development
+**Metodologías:** Scrum, Kanban, Spec-Driven Development (SDD), BDD/Gherkin, ISO/IEC 25010, SCORM
 
-**Metodologías:** Scrum, BDD/Gherkin, ISO/IEC 25010, SCORM, PMBOK
-
-**Idiomas:** Español (nativo) · Inglés intermedio, lectura técnica fluida
+**Idiomas:** Español (nativo) · Inglés intermedio (lectura técnica fluida)
