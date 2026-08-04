@@ -3,7 +3,7 @@
 - Phone: +51 927 760 122
 - Email: [jeffry.25.ru@gmail.com](mailto:jeffry.25.ru@gmail.com)
 - Location: Trujillo, Perú
-- LinkedIn: [jeffry-anderson-romero-uriol-05b728333](https://linkedin.com/in/jeffry-anderson-romero-uriol-05b728333)
+- LinkedIn: [jeffry25ru](https://linkedin.com/in/jeffry25ru)
 - GitHub: [JeffryRU](https://github.com/JeffryRU)
 
 
