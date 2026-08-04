@@ -8,7 +8,7 @@
 
 
 # Perfil
-Estudiante de último ciclo en búsqueda de prácticas preprofesionales para aplicar y fortalecer mis conocimientos en programación y análisis de datos. Desarrollo aplicaciones web de extremo a extremo con Angular, React, FastAPI y PostgreSQL, entre otras tecnologías. Escribo la especificación antes que el código y cierro cada funcionalidad con pruebas en verde e integración continua. Aprendo herramientas nuevas por cuenta propia y las llevo a proyectos reales; me integro con facilidad en equipos ágiles.
+Estudiante de último ciclo en busca de prácticas preprofesionales en desarrollo de software. Construyo aplicaciones web de extremo a extremo con Angular, React, FastAPI y PostgreSQL; en **GenOVA** levanté una plataforma que crea material educativo con IA generativa y lo exporta como paquetes SCORM listos para un LMS. Escribo la especificación antes que el código y no cierro una funcionalidad sin pruebas en verde e integración continua.
 
 # Educación y certificaciones
 ## **Universidad Privada Antenor Orrego (UPAO)**, Ingeniería de Computación y Sistemas -- Trujillo, Perú
@@ -34,9 +34,11 @@ Angular 22 · FastAPI · Supabase (PostgreSQL + pgvector) · LangChain/LangGraph
 
 - Plataforma web que genera Objetos Virtuales de Aprendizaje (OVA) con el modelo pedagógico 5E y los exporta como paquetes **SCORM 1.2** listos para subir a un LMS (Moodle, Canvas, Chamilo)
 
-- Backend **FastAPI** con unos 120 endpoints REST, autenticación JWT y bcrypt, progreso en tiempo real por SSE, logging y monitoreo con **LangSmith**, cola persistente con Redis y RAG multimodal sobre **pgvector**, con agentes que validan y reparan automáticamente el HTML que genera el modelo
+- Construí el backend en **FastAPI** con 120 endpoints REST, autenticación JWT, progreso en tiempo real por SSE y RAG multimodal sobre **pgvector**
 
-- Diseñé el *harness* de agentes y el flujo de desarrollo guiado por especificación del repositorio: ninguna funcionalidad se implementa sin una especificación aprobada, ni se cierra sin las pruebas en verde (Vitest, pytest, BDD, E2E) e integración continua en GitHub Actions
+- Añadí agentes que validan y reparan automáticamente el HTML generado, con cola persistente en Redis y trazas en **LangSmith**
+
+- Diseñé el *harness* de agentes y el flujo guiado por especificación del repositorio: ninguna funcionalidad se implementa sin especificación aprobada ni se cierra sin pruebas en verde (pytest, Vitest, BDD) e integración continua
 
 
 
@@ -62,8 +64,8 @@ Java Spring Boot · TypeScript · Terraform (AWS) · Jenkins · Docker
 
 
 
-# Experiencia en proyectos
-## **Desarrollador backend (Scrum Team Member)**, EduAccess - Tutoring and Academic Support -- UPAO, Trujillo
+# Experiencia en equipos Scrum
+## **Desarrollador backend**, EduAccess -- UPAO, Trujillo
 
 Ago 2024 – Dic 2024
 
@@ -71,7 +73,7 @@ Ago 2024 – Dic 2024
 
 
 
-## **Desarrollador full-stack (Scrum Team Member)**, Megalabs -- UPAO, Trujillo
+## **Desarrollador full-stack**, Megalabs -- UPAO, Trujillo
 
 Ago 2024 – Dic 2024
 

@@ -14,13 +14,12 @@ cv:
 
   sections:
     Perfil:
-      - "Estudiante de último ciclo en búsqueda de prácticas preprofesionales para aplicar
-        y fortalecer mis conocimientos en programación y análisis de datos. Desarrollo
-        aplicaciones web de extremo a extremo con Angular, React, FastAPI y PostgreSQL,
-        entre otras tecnologías. Escribo la especificación antes que el código y cierro
-        cada funcionalidad con pruebas en verde e integración continua. Aprendo
-        herramientas nuevas por cuenta propia y las llevo a proyectos reales; me integro
-        con facilidad en equipos ágiles."
+      - "Estudiante de último ciclo en busca de prácticas preprofesionales en desarrollo
+        de software. Construyo aplicaciones web de extremo a extremo con Angular, React,
+        FastAPI y PostgreSQL; en **GenOVA** levanté una plataforma que crea material
+        educativo con IA generativa y lo exporta como paquetes SCORM listos para un LMS.
+        Escribo la especificación antes que el código y no cierro una funcionalidad sin
+        pruebas en verde e integración continua."
 
     Educación y certificaciones:
       - institution: Universidad Privada Antenor Orrego (UPAO)
@@ -50,14 +49,13 @@ cv:
           - Plataforma web que genera Objetos Virtuales de Aprendizaje (OVA) con el modelo
             pedagógico 5E y los exporta como paquetes **SCORM 1.2** listos para subir a un
             LMS (Moodle, Canvas, Chamilo)
-          - Backend **FastAPI** con unos 120 endpoints REST, autenticación JWT y bcrypt,
-            progreso en tiempo real por SSE, logging y monitoreo con **LangSmith**, cola
-            persistente con Redis y RAG multimodal sobre **pgvector**, con agentes que
-            validan y reparan automáticamente el HTML que genera el modelo
-          - "Diseñé el *harness* de agentes y el flujo de desarrollo guiado por
-            especificación del repositorio: ninguna funcionalidad se implementa sin una
-            especificación aprobada, ni se cierra sin las pruebas en verde (Vitest,
-            pytest, BDD, E2E) e integración continua en GitHub Actions"
+          - Construí el backend en **FastAPI** con 120 endpoints REST, autenticación JWT,
+            progreso en tiempo real por SSE y RAG multimodal sobre **pgvector**
+          - Añadí agentes que validan y reparan automáticamente el HTML generado, con
+            cola persistente en Redis y trazas en **LangSmith**
+          - "Diseñé el *harness* de agentes y el flujo guiado por especificación del
+            repositorio: ninguna funcionalidad se implementa sin especificación aprobada
+            ni se cierra sin pruebas en verde (pytest, Vitest, BDD) e integración continua"
 
       - name: "[RSL_RAG](https://github.com/JeffryRU/RSL_RAG) - Sistema RAG local para revisión sistemática"
         start_date: 2026-05
@@ -78,9 +76,9 @@ cv:
             como código en **Terraform** sobre AWS y del entorno de integración continua
             con **Jenkins**
 
-    Experiencia en proyectos:
-      - company: EduAccess - Tutoring and Academic Support
-        position: Desarrollador backend (Scrum Team Member)
+    Experiencia en equipos Scrum:
+      - company: EduAccess
+        position: Desarrollador backend
         location: UPAO, Trujillo
         start_date: 2024-08
         end_date: 2024-12
@@ -89,7 +87,7 @@ cv:
             material con estudiantes en riesgo académico; desarrollé la creación de
             cursos, la gestión documental y las notificaciones automáticas
       - company: Megalabs
-        position: Desarrollador full-stack (Scrum Team Member)
+        position: Desarrollador full-stack
         location: UPAO, Trujillo
         start_date: 2024-08
         end_date: 2024-12
@@ -131,6 +129,9 @@ design:
     space_below_name: 0.3cm
     space_below_headline: 0.3cm
     space_below_connections: 0.3cm
+    connections:
+      # Muestra el prefijo +51; por defecto RenderCV usa "national" y lo oculta
+      phone_number_format: international
   section_titles:
     space_above: 0.32cm
     space_below: 0.18cm
