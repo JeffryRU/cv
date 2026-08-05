@@ -1,0 +1,95 @@
+# Jeffry Anderson Romero Uriol's CV
+
+- Phone: +51 927 760 122
+- Email: [jeffry.25.ru@gmail.com](mailto:jeffry.25.ru@gmail.com)
+- Location: Trujillo, Perú
+- LinkedIn: [jeffry25ru](https://linkedin.com/in/jeffry25ru)
+- GitHub: [JeffryRU](https://github.com/JeffryRU)
+
+
+# Perfil
+Estudiante de último ciclo en busca de prácticas preprofesionales en desarrollo de software. Construyo aplicaciones web de extremo a extremo con Angular, React y FastAPI, consumiendo y exponiendo **APIs REST** sobre **bases de datos SQL**. Uso **inteligencia artificial** dentro del propio flujo de desarrollo: en **GenOVA** monté un harness de agentes que no deja cerrar una funcionalidad sin especificación aprobada ni pruebas en verde.
+
+# Educación y certificaciones
+## **Universidad Privada Antenor Orrego (UPAO)**, Ingeniería de Computación y Sistemas -- Trujillo, Perú
+Feb 2022 – presente
+
+- Cursando X ciclo, el último de la carrera con egreso previsto en diciembre de 2026
+
+- Tesis en curso: Efecto de la IA generativa en la calidad técnica de Objetos Virtuales de Aprendizaje, evaluada con ISO/IEC 25010, SCORM y TAM
+
+
+
+## **Colegio de Ingenieros del Perú - CD La Libertad**, Cert. en Power Pivot y Power BI -- Trujillo, Perú
+Jun 2025
+
+
+
+# Proyectos
+## **[GenOVA](https://github.com/GenOVA-UPAO/GenOVA) - Generación de material educativo con IA**
+
+May 2026 – presente
+
+Angular 22 · FastAPI · Supabase (PostgreSQL + pgvector) · LangChain/LangGraph · Groq / OpenRouter · Docker · SCORM 1.2
+
+- Plataforma web que genera Objetos Virtuales de Aprendizaje (OVA) con el modelo pedagógico 5E y los exporta como paquetes **SCORM 1.2** listos para subir a un LMS (Moodle, Canvas, Chamilo)
+
+- Construí el backend en **FastAPI** con 120 endpoints REST, autenticación JWT, progreso en tiempo real por SSE y RAG multimodal sobre **pgvector**
+
+- Añadí agentes que validan y reparan automáticamente el HTML generado, con cola persistente en Redis y trazas en **LangSmith**
+
+- Diseñé el *harness* de agentes y el flujo guiado por especificación del repositorio: ninguna funcionalidad se implementa sin especificación aprobada ni se cierra sin pruebas en verde (pytest, Vitest, BDD) e integración continua
+
+
+
+## **[RSL_RAG](https://github.com/JeffryRU/RSL_RAG) - Sistema RAG local para revisión sistemática**
+
+May 2026 – Jun 2026
+
+FastAPI · ChromaDB · Ollama · n8n · Docker Compose
+
+- Alternativa 100% local a NotebookLM que indexa artículos académicos en PDF sobre ChromaDB y los consulta con modelos servidos por Ollama, sin API de pago
+
+- Automaticé el flujo con **n8n**: detecta las filas pendientes en Google Sheets, consulta el servicio RAG y devuelve los resultados a la hoja
+
+
+
+## **[MovieSphere](https://github.com/MovieSphere) - Plataforma de microservicios**
+
+Abr 2025 – Jul 2025
+
+Java Spring Boot · TypeScript · Terraform (AWS) · Jenkins · Docker
+
+- Proyecto en equipo con 8 microservicios; me encargué de la infraestructura como código en **Terraform** sobre AWS y del entorno de integración continua con **Jenkins**
+
+
+
+# Experiencia en equipos Scrum
+## **Desarrollador backend**, EduAccess -- UPAO, Trujillo
+
+Ago 2024 – Dic 2024
+
+- Plataforma en **Spring Boot + Angular** para que los docentes compartan material con estudiantes en riesgo académico; desarrollé la creación de cursos, la gestión documental y las notificaciones automáticas
+
+
+
+## **Desarrollador full-stack**, Megalabs -- UPAO, Trujillo
+
+Ago 2024 – Dic 2024
+
+- Sistema en **Spring Boot + React** para entrega y recolección de muestras de laboratorio; implementé la seguridad del frontend, la página de inicio, el dashboard y el módulo de calendario
+
+
+
+# Habilidades técnicas
+**Lenguajes:** JavaScript, TypeScript, Python, Java, SQL, HTML5/CSS3
+
+**Frameworks:** Angular, React, FastAPI, Spring Boot, Tailwind CSS
+
+**Bases de datos e IA:** PostgreSQL, MySQL, MongoDB, Supabase, LangChain/LangGraph, Ollama, n8n, Power BI, Power Pivot
+
+**DevOps y pruebas:** Git, GitHub Actions, Docker, pytest, Vitest, Terraform (AWS), Jenkins
+
+**Metodologías:** Scrum, Kanban, Spec-Driven Development (SDD), BDD/Gherkin, ISO/IEC 25010, SCORM
+
+**Idiomas:** Español (nativo) · Inglés intermedio (lectura técnica fluida)
