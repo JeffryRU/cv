@@ -1,0 +1,155 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+
+# Versión en inglés de cv.yaml. Al cambiar el CV maestro, actualiza también este
+# archivo: son dos documentos independientes, RenderCV no traduce contenido.
+
+cv:
+  name: Jeffry Anderson Romero Uriol
+  headline: Computer Science and Systems Engineering Student - Web Development and Generative AI
+  location: Trujillo, Peru
+  email: jeffry.25.ru@gmail.com
+  phone: "+51927760122"
+  social_networks:
+    - network: LinkedIn
+      username: jeffry25ru
+    - network: GitHub
+      username: JeffryRU
+
+  sections:
+    Summary:
+      - "Final-year Computer Science and Systems Engineering student looking for a
+        software development internship. I build end-to-end web applications with
+        Angular, React, FastAPI and PostgreSQL; at **GenOVA** I built a platform that
+        creates educational material with generative AI and exports it as SCORM
+        packages ready for an LMS. I write the specification before the code and never
+        close a feature without a passing test suite and continuous integration."
+
+    Education and Certifications:
+      - institution: Universidad Privada Antenor Orrego (UPAO)
+        area: Computer Science & Systems Engineering
+        location: Trujillo, Peru
+        start_date: 2022-02
+        end_date: present
+        highlights:
+          - "Final semester of the degree, with graduation expected in December 2026"
+          - "Thesis in progress: the effect of generative AI on the technical quality
+            of virtual learning objects, assessed with ISO/IEC 25010, SCORM and TAM"
+
+      - institution: Colegio de Ingenieros del Perú - La Libertad Chapter
+        area: Power Pivot and Power BI
+        degree: Cert.
+        location: Trujillo, Peru
+        date: 2025-06
+
+    Projects:
+      - name: "[GenOVA](https://github.com/GenOVA-UPAO/GenOVA) - AI-generated learning material"
+        start_date: 2026-05
+        end_date: present
+        summary: Angular 22 · FastAPI · Supabase (PostgreSQL + pgvector) ·
+          LangChain/LangGraph · Groq / OpenRouter · Docker · SCORM 1.2
+        highlights:
+          - Web platform that generates virtual learning objects with the 5E
+            instructional model and exports them as **SCORM 1.2** packages ready to
+            upload to an LMS (Moodle, Canvas, Chamilo)
+          - Built the backend in **FastAPI** with 120 REST endpoints, JWT
+            authentication, real-time progress over SSE and multimodal RAG on
+            **pgvector**
+          - Added agents that automatically validate and repair the generated HTML,
+            with a persistent Redis queue and tracing in **LangSmith**
+          - "Designed the agent *harness* and the repository's spec-driven workflow:
+            no feature is implemented without an approved specification, and none is
+            closed without a passing test suite (pytest, Vitest, BDD) and continuous
+            integration"
+
+      - name: "[RSL_RAG](https://github.com/JeffryRU/RSL_RAG) - Local RAG system for systematic reviews"
+        start_date: 2026-05
+        end_date: 2026-06
+        summary: FastAPI · ChromaDB · Ollama · n8n · Docker Compose
+        highlights:
+          - Fully local alternative to NotebookLM that indexes academic PDFs in
+            ChromaDB and queries them with models served by Ollama, with no paid API
+          - "Automated the workflow with **n8n**: it detects pending rows in Google
+            Sheets, queries the RAG service and writes the results back to the sheet"
+
+      - name: "[MovieSphere](https://github.com/MovieSphere) - Microservices platform"
+        start_date: 2025-04
+        end_date: 2025-07
+        summary: Java Spring Boot · TypeScript · Terraform (AWS) · Jenkins · Docker
+        highlights:
+          - Team project with 8 microservices; I owned the infrastructure as code in
+            **Terraform** on AWS and the continuous integration environment with
+            **Jenkins**
+
+    Scrum Team Experience:
+      - company: EduAccess
+        position: Backend Developer
+        location: UPAO, Trujillo
+        start_date: 2024-08
+        end_date: 2024-12
+        highlights:
+          - "**Spring Boot + Angular** platform for teachers to share materials with
+            students at academic risk; I built course creation, document management
+            and automated notifications"
+      - company: Megalabs
+        position: Full-stack Developer
+        location: UPAO, Trujillo
+        start_date: 2024-08
+        end_date: 2024-12
+        highlights:
+          - "**Spring Boot + React** system for laboratory sample delivery and
+            collection; I implemented frontend security, the landing page, the
+            dashboard and the calendar module"
+
+    Technical Skills:
+      - label: Programming languages
+        details: Python, Java, TypeScript, JavaScript, SQL, HTML/CSS
+      - label: Frameworks
+        details: Angular, React, FastAPI, Spring Boot, Tailwind CSS
+      - label: Data and AI
+        details: PostgreSQL, MySQL, MongoDB, Supabase, LangChain/LangGraph, Ollama, n8n,
+          Power BI, Power Pivot
+      - label: DevOps and testing
+        details: Docker, Terraform (AWS), Jenkins, GitHub Actions, Git, pytest, Vitest
+      - label: Methodologies
+        details: Scrum, Kanban, Spec-Driven Development (SDD), BDD/Gherkin,
+          ISO/IEC 25010, SCORM
+      - label: Languages
+        details: Spanish (native) · English (intermediate, fluent technical reading)
+
+design:
+  theme: engineeringresumes
+  page:
+    size: a4
+    top_margin: 1.2cm
+    bottom_margin: 1.2cm
+    left_margin: 1.3cm
+    right_margin: 1.3cm
+  typography:
+    font_size:
+      body: 9.2pt
+      name: 20pt
+    line_spacing: 0.44em
+  header:
+    space_below_name: 0.3cm
+    space_below_headline: 0.3cm
+    space_below_connections: 0.3cm
+    connections:
+      # Muestra el prefijo +51; por defecto RenderCV usa "national" y lo oculta
+      phone_number_format: international
+      # Con la URL corta de LinkedIn, este espaciado mete los cinco datos de
+      # contacto en una sola línea; con el de fábrica el GitHub quedaba huérfano
+      space_between_connections: 0.25cm
+  section_titles:
+    space_above: 0.32cm
+    space_below: 0.18cm
+  sections:
+    space_between_regular_entries: 0.3cm
+  entries:
+    date_and_location_width: 3.6cm
+
+locale:
+  language: english
+  # El locale inglés de RenderCV trae June, July y Sept sin abreviar (estilo AP).
+  # Se uniforman a tres letras para que la columna de fechas quede pareja.
+  month_abbreviations:
+    [Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec]

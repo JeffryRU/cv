@@ -1,3 +1,4 @@
 # Intermedios de RenderCV — el PDF, el PNG y el Markdown sí se versionan
-**/output/*.typ
-**/output/*.html
+# El comodín cubre output/, output-en/ y los output/ de cada postulación
+**/output*/*.typ
+**/output*/*.html

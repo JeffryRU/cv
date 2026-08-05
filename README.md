@@ -17,6 +17,10 @@ uv tool install "rendercv[full]"
 rendercv render cv.yaml -o output
 ```
 
+```bash
+rendercv render cv-en.yaml -o output-en
+```
+
 Para iterar mientras editas el YAML:
 
 ```bash
@@ -28,7 +32,8 @@ rendercv render cv.yaml -o output --watch
 | Archivo | Contenido |
 |---|---|
 | `cv.yaml` | Contenido (`cv`), diseño (`design`) e idioma (`locale`) en un solo archivo |
-| `output/` | PDF, PNG y Markdown generados |
+| `cv-en.yaml` | La misma versión en inglés. **Son dos documentos independientes**: RenderCV no traduce, así que al cambiar uno hay que cambiar el otro |
+| `output/` · `output-en/` | PDF, PNG y Markdown generados de cada uno |
 | `logros.md` | Banco de evidencia: logros con su nivel de verificación (materia prima del CV) |
 | `postulaciones/` | Una carpeta por convocatoria: CV adaptado, oferta y notas |
 | `.claude/skills/` | Skills de Claude Code para mantener el CV |
