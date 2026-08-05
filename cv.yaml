@@ -132,6 +132,9 @@ design:
     connections:
       # Muestra el prefijo +51; por defecto RenderCV usa "national" y lo oculta
       phone_number_format: international
+      # Con la URL corta de LinkedIn, este espaciado mete los cinco datos de
+      # contacto en una sola línea; con el de fábrica el GitHub quedaba huérfano
+      space_between_connections: 0.25cm
   section_titles:
     space_above: 0.32cm
     space_below: 0.18cm
