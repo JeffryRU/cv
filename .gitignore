@@ -2,3 +2,4 @@
 # El comodín cubre output/, output-en/ y los output/ de cada postulación
 **/output*/*.typ
 **/output*/*.html
+*.atl

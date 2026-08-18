@@ -48,7 +48,7 @@ May 2026 – Jun 2026
 
 FastAPI · ChromaDB · Ollama · n8n · Docker Compose
 
-- Alternativa 100% local a NotebookLM que indexa artículos académicos en PDF sobre ChromaDB y los consulta con modelos servidos por Ollama, sin API de pago
+- Alternativa local a NotebookLM que indexa artículos académicos en PDF sobre ChromaDB y los consulta con modelos servidos por Ollama, sin API de pago
 
 - Automaticé el flujo con **n8n**: detecta las filas pendientes en Google Sheets, consulta el servicio RAG y devuelve los resultados a la hoja
 
@@ -90,6 +90,6 @@ Ago 2024 – Dic 2024
 
 **DevOps y pruebas:** Docker, Terraform (AWS), Jenkins, GitHub Actions, Git, pytest, Vitest
 
-**Metodologías:** Scrum, Kanban, Spec-Driven Development (SDD), BDD/Gherkin, ISO/IEC 25010, SCORM
+**Metodologías:** Scrum, Spec-Driven Development (SDD), BDD/Gherkin, Test-Driven Development (TDD)
 
-**Idiomas:** Español (nativo) · Inglés intermedio (lectura técnica fluida)
+**Idiomas:** Español (nativo) · Inglés avanzado (lectura técnica fluida)
