@@ -82,26 +82,23 @@ cv:
             **Terraform** on AWS and the continuous integration environment with
             **Jenkins**
 
-    Scrum Team Experience:
-      - company: "[EduAccess](https://github.com/Tutoring-and-Academic-Support)"
-        position: Full-stack Developer
-        location: UPAO, Trujillo
+      - name: "[EduAccess](https://github.com/Tutoring-and-Academic-Support) - Support for students at academic risk"
         start_date: 2024-08
         end_date: 2024-12
+        summary: Java Spring Boot · Angular
         highlights:
-          - "**Spring Boot + Angular** platform for teachers to share materials with
-            students at academic risk; in a five-person team, I built per-course
-            comments and tutor notifications in the API, and the landing page and
-            responsive navigation in Angular"
-      - company: "[Megalabs](https://github.com/dsanchezchu/megalabs-web)"
-        position: Full-stack Developer
-        location: UPAO, Trujillo
+          - Platform for teachers to share materials with students at academic risk;
+            in a five-person team, I built per-course comments and tutor notifications
+            in the API, and the landing page and responsive navigation in Angular
+
+      - name: "[Megalabs](https://github.com/dsanchezchu/megalabs-web) - Laboratory sample management"
         start_date: 2024-08
         end_date: 2024-12
+        summary: Java Spring Boot · React
         highlights:
-          - "**Spring Boot + React** system for laboratory sample delivery and
-            collection; in a four-person team, I implemented frontend security, the
-            landing page, the dashboard and the calendar module"
+          - System for laboratory sample delivery and collection; in a four-person
+            team, I implemented frontend security, the landing page, the dashboard and
+            the calendar module
 
     Technical Skills:
       - label: Programming languages
@@ -118,6 +115,15 @@ cv:
           with Gherkin, Test-Driven Development (TDD)
       - label: Languages
         details: Spanish (native) · English (advanced, fluent technical reading)
+
+    Soft Skills:
+      - label: Teamwork
+        details: I split tasks, share what I know and keep the team's agreements
+      - label: User focus
+        details: I listen to the people who will use the system and validate with them
+          before calling anything done
+      - label: Self-directed learning
+        details: I learn the tools a project needs on my own and put them to use quickly
 
 design:
   theme: engineeringresumes

@@ -64,20 +64,23 @@ Java Spring Boot · TypeScript · Terraform (AWS) · Jenkins · Docker
 
 
 
-# Scrum Team Experience
-## **Full-stack Developer**, [EduAccess](https://github.com/Tutoring-and-Academic-Support) -- UPAO, Trujillo
+## **[EduAccess](https://github.com/Tutoring-and-Academic-Support) - Support for students at academic risk**
 
 Aug 2024 – Dec 2024
 
-- **Spring Boot + Angular** platform for teachers to share materials with students at academic risk; in a five-person team, I built per-course comments and tutor notifications in the API, and the landing page and responsive navigation in Angular
+Java Spring Boot · Angular
+
+- Platform for teachers to share materials with students at academic risk; in a five-person team, I built per-course comments and tutor notifications in the API, and the landing page and responsive navigation in Angular
 
 
 
-## **Full-stack Developer**, [Megalabs](https://github.com/dsanchezchu/megalabs-web) -- UPAO, Trujillo
+## **[Megalabs](https://github.com/dsanchezchu/megalabs-web) - Laboratory sample management**
 
 Aug 2024 – Dec 2024
 
-- **Spring Boot + React** system for laboratory sample delivery and collection; in a four-person team, I implemented frontend security, the landing page, the dashboard and the calendar module
+Java Spring Boot · React
+
+- System for laboratory sample delivery and collection; in a four-person team, I implemented frontend security, the landing page, the dashboard and the calendar module
 
 
 
@@ -93,3 +96,10 @@ Aug 2024 – Dec 2024
 **Methodologies and practices:** Scrum, Spec-Driven Development (SDD), Behavior-Driven Development (BDD) with Gherkin, Test-Driven Development (TDD)
 
 **Languages:** Spanish (native) · English (advanced, fluent technical reading)
+
+# Soft Skills
+**Teamwork:** I split tasks, share what I know and keep the team's agreements
+
+**User focus:** I listen to the people who will use the system and validate with them before calling anything done
+
+**Self-directed learning:** I learn the tools a project needs on my own and put them to use quickly

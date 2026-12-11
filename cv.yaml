@@ -78,26 +78,24 @@ cv:
             como código en **Terraform** sobre AWS y del entorno de integración continua
             con **Jenkins**
 
-    Experiencia en equipos Scrum:
-      - company: "[EduAccess](https://github.com/Tutoring-and-Academic-Support)"
-        position: Desarrollador full-stack
-        location: UPAO, Trujillo
+      - name: "[EduAccess](https://github.com/Tutoring-and-Academic-Support) - Apoyo a estudiantes en riesgo académico"
         start_date: 2024-08
         end_date: 2024-12
+        summary: Java Spring Boot · Angular
         highlights:
-          - Plataforma en **Spring Boot + Angular** para que los docentes compartan
-            material con estudiantes en riesgo académico; en un equipo de cinco, desarrollé
-            en la API los comentarios por curso y las notificaciones a tutores, y en
-            Angular la página de inicio y la navegación responsiva
-      - company: "[Megalabs](https://github.com/dsanchezchu/megalabs-web)"
-        position: Desarrollador full-stack
-        location: UPAO, Trujillo
+          - Plataforma para que los docentes compartan material con estudiantes en
+            riesgo académico; en un equipo de cinco, desarrollé en la API los comentarios
+            por curso y las notificaciones a tutores, y en Angular la página de inicio y
+            la navegación responsiva
+
+      - name: "[Megalabs](https://github.com/dsanchezchu/megalabs-web) - Gestión de muestras de laboratorio"
         start_date: 2024-08
         end_date: 2024-12
+        summary: Java Spring Boot · React
         highlights:
-          - Sistema en **Spring Boot + React** para entrega y recolección de muestras
-            de laboratorio; en un equipo de cuatro, implementé la seguridad del frontend,
-            la página de inicio, el dashboard y el módulo de calendario
+          - Sistema para entrega y recolección de muestras de laboratorio; en un equipo
+            de cuatro, implementé la seguridad del frontend, la página de inicio, el
+            dashboard y el módulo de calendario
 
     Habilidades técnicas:
       - label: Lenguajes
@@ -114,6 +112,16 @@ cv:
           con Gherkin, Test-Driven Development (TDD)
       - label: Idiomas
         details: Español (nativo) · Inglés avanzado (lectura técnica fluida)
+
+    Habilidades blandas:
+      - label: Trabajo en equipo
+        details: reparto tareas, comparto lo que sé y cumplo los acuerdos del equipo
+      - label: Orientación al usuario
+        details: escucho a quien usará el sistema y valido con esa persona antes de dar
+          algo por terminado
+      - label: Aprendizaje autónomo
+        details: aprendo por mi cuenta las herramientas que un proyecto necesita y las
+          aplico rápido
 
 design:
   theme: engineeringresumes

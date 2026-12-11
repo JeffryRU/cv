@@ -64,20 +64,23 @@ Java Spring Boot · TypeScript · Terraform (AWS) · Jenkins · Docker
 
 
 
-# Experiencia en equipos Scrum
-## **Desarrollador full-stack**, [EduAccess](https://github.com/Tutoring-and-Academic-Support) -- UPAO, Trujillo
+## **[EduAccess](https://github.com/Tutoring-and-Academic-Support) - Apoyo a estudiantes en riesgo académico**
 
 Ago 2024 – Dic 2024
 
-- Plataforma en **Spring Boot + Angular** para que los docentes compartan material con estudiantes en riesgo académico; en un equipo de cinco, desarrollé en la API los comentarios por curso y las notificaciones a tutores, y en Angular la página de inicio y la navegación responsiva
+Java Spring Boot · Angular
+
+- Plataforma para que los docentes compartan material con estudiantes en riesgo académico; en un equipo de cinco, desarrollé en la API los comentarios por curso y las notificaciones a tutores, y en Angular la página de inicio y la navegación responsiva
 
 
 
-## **Desarrollador full-stack**, [Megalabs](https://github.com/dsanchezchu/megalabs-web) -- UPAO, Trujillo
+## **[Megalabs](https://github.com/dsanchezchu/megalabs-web) - Gestión de muestras de laboratorio**
 
 Ago 2024 – Dic 2024
 
-- Sistema en **Spring Boot + React** para entrega y recolección de muestras de laboratorio; en un equipo de cuatro, implementé la seguridad del frontend, la página de inicio, el dashboard y el módulo de calendario
+Java Spring Boot · React
+
+- Sistema para entrega y recolección de muestras de laboratorio; en un equipo de cuatro, implementé la seguridad del frontend, la página de inicio, el dashboard y el módulo de calendario
 
 
 
@@ -93,3 +96,10 @@ Ago 2024 – Dic 2024
 **Metodologías y prácticas:** Scrum, Spec-Driven Development (SDD), Behavior-Driven Development (BDD) con Gherkin, Test-Driven Development (TDD)
 
 **Idiomas:** Español (nativo) · Inglés avanzado (lectura técnica fluida)
+
+# Habilidades blandas
+**Trabajo en equipo:** reparto tareas, comparto lo que sé y cumplo los acuerdos del equipo
+
+**Orientación al usuario:** escucho a quien usará el sistema y valido con esa persona antes de dar algo por terminado
+
+**Aprendizaje autónomo:** aprendo por mi cuenta las herramientas que un proyecto necesita y las aplico rápido
