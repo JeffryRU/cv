@@ -90,6 +90,6 @@ Ago 2024 – Dic 2024
 
 **DevOps y pruebas:** Docker, Terraform (AWS), Jenkins, GitHub Actions, Git, pytest, Vitest
 
-**Metodologías:** Scrum, Spec-Driven Development (SDD), BDD/Gherkin, Test-Driven Development (TDD)
+**Metodologías y prácticas:** Scrum, Spec-Driven Development (SDD), Behavior-Driven Development (BDD) con Gherkin, Test-Driven Development (TDD)
 
 **Idiomas:** Español (nativo) · Inglés avanzado (lectura técnica fluida)

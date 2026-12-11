@@ -110,9 +110,9 @@ cv:
           Power BI, Power Pivot
       - label: DevOps and testing
         details: Docker, Terraform (AWS), Jenkins, GitHub Actions, Git, pytest, Vitest
-      - label: Methodologies
-        details: Scrum, Spec-Driven Development (SDD), BDD/Gherkin,
-          Test-Driven Development (TDD)
+      - label: Methodologies and practices
+        details: Scrum, Spec-Driven Development (SDD), Behavior-Driven Development (BDD)
+          with Gherkin, Test-Driven Development (TDD)
       - label: Languages
         details: Spanish (native) · English (advanced, fluent technical reading)
 
