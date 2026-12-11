@@ -32,11 +32,11 @@ no la fuente de verdad del contenido.
 
 | Proyecto | Repositorio | Rol |
 |---|---|---|
-| GenOVA | `GenOVA-UPAO/GenOVA` (público) | Arquitectura, backend, harness de agentes |
-| RSL_RAG | `JeffryRU/RSL_RAG` (**privado**) | Autor único |
+| GenOVA | `GenOVA-UPAO/GenOVA` (público) | Mayor parte del desarrollo en equipo de dos (83 % commits, 65 % PRs); validada con docentes |
+| RSL_RAG | `JeffryRU/RSL_RAG` (público) | Autor único; usado en parte de la RSL de la tesis |
 | MovieSphere | organización `MovieSphere` | Infraestructura (Terraform) y CI (Jenkins) |
-| EduAccess | proyecto de curso UPAO | Backend Spring Boot |
-| Megalabs | proyecto de curso UPAO | Full-stack Spring Boot + React |
+| EduAccess | org `Tutoring-and-Academic-Support` (público), equipo de 5 | Full-stack: comentarios y notificaciones en la API; inicio y navegación en Angular |
+| Megalabs | `dsanchezchu/megalabs-web` y `megalabs-api` (públicos), equipo de 4 | Full-stack Spring Boot + React |
 
 > Antes de enlazar un repositorio en el CV hay que comprobar que sea **público**.
 > Un enlace a repositorio privado es un 404 para el reclutador.

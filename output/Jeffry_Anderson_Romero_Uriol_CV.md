@@ -32,7 +32,7 @@ May 2026 – presente
 
 Angular 22 · FastAPI · Supabase (PostgreSQL + pgvector) · LangChain/LangGraph · Groq / OpenRouter · Docker · SCORM 1.2
 
-- Plataforma web que genera Objetos Virtuales de Aprendizaje (OVA) con el modelo pedagógico 5E y los exporta como paquetes **SCORM 1.2** listos para subir a un LMS (Moodle, Canvas, Chamilo)
+- En un equipo de dos, desarrollé la mayor parte de una plataforma, ya validada con docentes, que les permite generar Objetos Virtuales de Aprendizaje (OVA) con el modelo 5E y publicarlos en su LMS (Moodle, Canvas, Chamilo) como paquetes **SCORM 1.2**, sin programarlos a mano
 
 - Construí el backend en **FastAPI** con 120 endpoints REST, autenticación JWT, progreso en tiempo real por SSE y RAG multimodal sobre **pgvector**
 
@@ -48,7 +48,7 @@ May 2026 – Jun 2026
 
 FastAPI · ChromaDB · Ollama · n8n · Docker Compose
 
-- Alternativa local a NotebookLM que indexa artículos académicos en PDF sobre ChromaDB y los consulta con modelos servidos por Ollama, sin API de pago
+- Alternativa local a NotebookLM que usé en parte de la revisión sistemática de mi tesis: indexa artículos académicos en PDF sobre ChromaDB y los consulta con modelos servidos por Ollama, sin API de pago
 
 - Automaticé el flujo con **n8n**: detecta las filas pendientes en Google Sheets, consulta el servicio RAG y devuelve los resultados a la hoja
 
@@ -65,19 +65,19 @@ Java Spring Boot · TypeScript · Terraform (AWS) · Jenkins · Docker
 
 
 # Experiencia en equipos Scrum
-## **Desarrollador backend**, EduAccess -- UPAO, Trujillo
+## **Desarrollador full-stack**, [EduAccess](https://github.com/Tutoring-and-Academic-Support) -- UPAO, Trujillo
 
 Ago 2024 – Dic 2024
 
-- Plataforma en **Spring Boot + Angular** para que los docentes compartan material con estudiantes en riesgo académico; desarrollé la creación de cursos, la gestión documental y las notificaciones automáticas
+- Plataforma en **Spring Boot + Angular** para que los docentes compartan material con estudiantes en riesgo académico; en un equipo de cinco, desarrollé en la API los comentarios por curso y las notificaciones a tutores, y en Angular la página de inicio y la navegación responsiva
 
 
 
-## **Desarrollador full-stack**, Megalabs -- UPAO, Trujillo
+## **Desarrollador full-stack**, [Megalabs](https://github.com/dsanchezchu/megalabs-web) -- UPAO, Trujillo
 
 Ago 2024 – Dic 2024
 
-- Sistema en **Spring Boot + React** para entrega y recolección de muestras de laboratorio; implementé la seguridad del frontend, la página de inicio, el dashboard y el módulo de calendario
+- Sistema en **Spring Boot + React** para entrega y recolección de muestras de laboratorio; en un equipo de cuatro, implementé la seguridad del frontend, la página de inicio, el dashboard y el módulo de calendario
 
 
 

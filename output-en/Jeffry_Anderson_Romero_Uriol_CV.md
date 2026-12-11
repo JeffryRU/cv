@@ -32,7 +32,7 @@ May 2026 – present
 
 Angular 22 · FastAPI · Supabase (PostgreSQL + pgvector) · LangChain/LangGraph · Groq / OpenRouter · Docker · SCORM 1.2
 
-- Web platform that generates virtual learning objects with the 5E instructional model and exports them as **SCORM 1.2** packages ready to upload to an LMS (Moodle, Canvas, Chamilo)
+- In a two-person team, built most of a platform, already validated with teachers, that lets them generate virtual learning objects with the 5E instructional model and publish them to their LMS (Moodle, Canvas, Chamilo) as **SCORM 1.2** packages, without coding them by hand
 
 - Built the backend in **FastAPI** with 120 REST endpoints, JWT authentication, real-time progress over SSE and multimodal RAG on **pgvector**
 
@@ -48,7 +48,7 @@ May 2026 – Jun 2026
 
 FastAPI · ChromaDB · Ollama · n8n · Docker Compose
 
-- Local alternative to NotebookLM that indexes academic PDFs in ChromaDB and queries them with models served by Ollama, with no paid API
+- Local alternative to NotebookLM that I used for part of my thesis's systematic literature review; it indexes academic PDFs in ChromaDB and queries them with models served by Ollama, with no paid API
 
 - Automated the workflow with **n8n**: it detects pending rows in Google Sheets, queries the RAG service and writes the results back to the sheet
 
@@ -65,19 +65,19 @@ Java Spring Boot · TypeScript · Terraform (AWS) · Jenkins · Docker
 
 
 # Scrum Team Experience
-## **Backend Developer**, EduAccess -- UPAO, Trujillo
+## **Full-stack Developer**, [EduAccess](https://github.com/Tutoring-and-Academic-Support) -- UPAO, Trujillo
 
 Aug 2024 – Dec 2024
 
-- **Spring Boot + Angular** platform for teachers to share materials with students at academic risk; I built course creation, document management and automated notifications
+- **Spring Boot + Angular** platform for teachers to share materials with students at academic risk; in a five-person team, I built per-course comments and tutor notifications in the API, and the landing page and responsive navigation in Angular
 
 
 
-## **Full-stack Developer**, Megalabs -- UPAO, Trujillo
+## **Full-stack Developer**, [Megalabs](https://github.com/dsanchezchu/megalabs-web) -- UPAO, Trujillo
 
 Aug 2024 – Dec 2024
 
-- **Spring Boot + React** system for laboratory sample delivery and collection; I implemented frontend security, the landing page, the dashboard and the calendar module
+- **Spring Boot + React** system for laboratory sample delivery and collection; in a four-person team, I implemented frontend security, the landing page, the dashboard and the calendar module
 
 
 
